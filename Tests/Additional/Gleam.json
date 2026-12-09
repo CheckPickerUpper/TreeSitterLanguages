@@ -1,0 +1,59 @@
+{
+  "title": "Gleam",
+  "member": "gleam",
+  "symbol": "tree_sitter_gleam",
+  "repo": "https://github.com/gleam-lang/tree-sitter-gleam",
+  "revision": "fa6d0d94804f1b342e175865a3dbeb316ee5115e",
+  "license": "Apache-2.0",
+  "licenses": [
+    "Licenses/Additional/Gleam-LICENSE.txt"
+  ],
+  "source": "import gleam/io\n\n/// Greets a caller.\npub fn greet(name: String) -> String {\n  \"Hello, \" <> name\n}\n",
+  "expected": [
+    [
+      "keyword",
+      "import"
+    ],
+    [
+      "keyword",
+      "pub"
+    ],
+    [
+      "keyword",
+      "fn"
+    ],
+    [
+      "function",
+      "greet"
+    ],
+    [
+      "type",
+      "String"
+    ],
+    [
+      "string",
+      "\"Hello, \""
+    ],
+    [
+      "comment",
+      "/// Greets a caller.\n"
+    ]
+  ],
+  "forbidden": [],
+  "notes": [],
+  "query_provenance": [
+    {
+      "repo": "https://github.com/gleam-lang/tree-sitter-gleam",
+      "revision": "fa6d0d94804f1b342e175865a3dbeb316ee5115e",
+      "path": "queries/highlights.scm"
+    },
+    {
+      "repo": "https://github.com/gleam-lang/tree-sitter-gleam",
+      "revision": "fa6d0d94804f1b342e175865a3dbeb316ee5115e",
+      "path": "queries/injections.scm"
+    }
+  ],
+  "query_adaptations": [
+    "Omit is-not? local predicates because Runestone does not run local-scope analysis; convert any-of? to anchored match?; omit valueless injection.combined directive."
+  ]
+}

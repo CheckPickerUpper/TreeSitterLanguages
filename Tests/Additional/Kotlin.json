@@ -1,0 +1,51 @@
+{
+  "title": "Kotlin",
+  "member": "kotlin",
+  "symbol": "tree_sitter_kotlin",
+  "repo": "https://github.com/fwcd/tree-sitter-kotlin",
+  "revision": "d6af96d2e23ef0a8ff5ab512864378cf08fba311",
+  "license": "MIT",
+  "licenses": [
+    "Licenses/Additional/Kotlin-LICENSE.txt",
+    "Licenses/Additional/Kotlin-Queries-APACHE-2.0.txt"
+  ],
+  "source": "package demo\n\n// comment\nfun greet(name: String): String {\n    val count = 42\n    return \"Hello, $name\"\n}\n",
+  "expected": [
+    [
+      "keyword.function",
+      "fun"
+    ],
+    [
+      "function",
+      "greet"
+    ],
+    [
+      "type.builtin",
+      "String"
+    ],
+    [
+      "keyword",
+      "val"
+    ],
+    [
+      "number",
+      "42"
+    ],
+    [
+      "comment",
+      "// comment"
+    ]
+  ],
+  "forbidden": [],
+  "notes": [],
+  "query_provenance": [
+    {
+      "repo": "https://github.com/fwcd/tree-sitter-kotlin",
+      "revision": "d6af96d2e23ef0a8ff5ab512864378cf08fba311",
+      "path": "queries/highlights.scm"
+    }
+  ],
+  "query_adaptations": [
+    "Map theme captures to Runestone highlight names; convert any-of? predicates to anchored match?."
+  ]
+}

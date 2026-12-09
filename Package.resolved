@@ -3,10 +3,10 @@
     "pins": [
       {
         "package": "Runestone",
-        "repositoryURL": "https://github.com/simonbs/Runestone",
+        "repositoryURL": "https://github.com/CheckPickerUpper/Runestone.git",
         "state": {
-          "branch": "main",
-          "revision": "56d233dea3f3caa9ed610bdd47fe7dcc376bd3e7",
+          "branch": null,
+          "revision": "c4aced067baa9c56ee1e609b2f24710a292d9c9d",
           "version": null
         }
       }

@@ -21,11 +21,13 @@ final class RunestoneLanguageSupportTests: XCTestCase {
             ("elixir", .elixir),
             ("elm", .elm),
             ("fish", .fish),
+            ("gleam", .gleam),
             ("glimmer", .glimmer),
             ("go", .go),
             ("hcl", .hcl),
             ("html", .html),
             ("haskell", .haskell),
+            ("ini", .ini),
             ("jsDoc", .jsDoc),
             ("json5", .json5),
             ("json", .json),
@@ -33,6 +35,7 @@ final class RunestoneLanguageSupportTests: XCTestCase {
             ("javaScript", .javaScript),
             ("jsx", .jsx),
             ("julia", .julia),
+            ("kotlin", .kotlin),
             ("latex", .latex),
             ("lua", .lua),
             ("markdownInline", .markdownInline),
@@ -40,6 +43,7 @@ final class RunestoneLanguageSupportTests: XCTestCase {
             ("nix", .nix),
             ("ocaml", .ocaml),
             ("objectiveC", .objectiveC),
+            ("odin", .odin),
             ("php", .php),
             ("pascal", .pascal),
             ("perl", .perl),
@@ -60,7 +64,7 @@ final class RunestoneLanguageSupportTests: XCTestCase {
             ("xml", .xml),
             ("yaml", .yaml),
         ]
-        let languagesWithoutFolding: Set<String> = ["comment", "jsDoc", "json5", "markdownInline", "r", "regex"]
+        let languagesWithoutFolding: Set<String> = ["comment", "gleam", "jsDoc", "json5", "kotlin", "markdownInline", "r", "regex"]
         for (name, language) in languages {
             XCTAssertNotNil(language.highlightsQuery, "Missing highlights for \(name)")
             XCTAssertEqual(language.foldsQuery != nil, !languagesWithoutFolding.contains(name), "Missing or unexpected folds for \(name)")

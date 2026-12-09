@@ -19,17 +19,20 @@
     "Elixir": "nvim-elixir",
     "Elm": "nvim-elm",
     "Fish": "nvim-fish",
+    "Gleam": null,
     "Glimmer": "upstream-Glimmer",
     "Go": "nvim-go",
     "HCL": "nvim-hcl",
     "HTML": "nvim-html",
     "Haskell": "nvim-haskell",
+    "INI": "upstream-INI",
     "JSDoc": null,
     "JSON": "nvim-json",
     "JSON5": null,
     "Java": "nvim-java",
     "JavaScript": "nvim-javascript",
     "Julia": "nvim-julia",
+    "Kotlin": null,
     "LaTeX": "nvim-latex",
     "Lua": "nvim-lua",
     "Markdown": "nvim-markdown",
@@ -37,6 +40,7 @@
     "Nix": "nvim-nix",
     "OCaml": "nvim-ocaml",
     "ObjectiveC": "upstream-ObjectiveC",
+    "Odin": "upstream-Odin",
     "PHP": "nvim-php",
     "Pascal": "nvim-pascal",
     "Perl": "upstream-Perl",
@@ -403,6 +407,14 @@
       "revision": "c67a73679db2945a686ca45d3e5318d86138e72a",
       "sha256": "f0be3c150b4fb64bfc572dd33e91299c5256bbb0cd346b151942f2945f45998e"
     },
+    "upstream-INI": {
+      "license": "Apache-2.0",
+      "notice": "Licenses/Additional/INI-LICENSE.txt",
+      "path": "queries/folds.scm",
+      "repository": "justinmk/tree-sitter-ini",
+      "revision": "e4018b5176132b4f3c5d6e61cea383f42288d0f5",
+      "sha256": "1dcade4c6c8e00e69d36d657f4b0fcbc5df741a80ce049a9ce35d7332314c49a"
+    },
     "upstream-ObjectiveC": {
       "license": "MIT",
       "notice": "Licenses/Folding/ObjectiveC.txt",
@@ -410,6 +422,14 @@
       "repository": "tree-sitter-grammars/tree-sitter-objc",
       "revision": "181a81b8f23a2d593e7ab4259981f50122909fda",
       "sha256": "ab98525c9291c1d2bfc1047ef321cd34c754f965526b7f1c4dc00c2e1f643ebf"
+    },
+    "upstream-Odin": {
+      "license": "MIT",
+      "notice": "Licenses/Additional/Odin-LICENSE.txt",
+      "path": "queries/folds.scm",
+      "repository": "tree-sitter-grammars/tree-sitter-odin",
+      "revision": "d2ca8efb4487e156a60d5bd6db2598b872629403",
+      "sha256": "43047b9820c399d94b6d06cd3cb0f56a3e7d3f5b633481bbefba37a490d3f79e"
     },
     "upstream-Perl": {
       "license": "MIT",

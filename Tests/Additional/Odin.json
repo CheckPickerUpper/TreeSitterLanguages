@@ -1,0 +1,59 @@
+{
+  "title": "Odin",
+  "member": "odin",
+  "symbol": "tree_sitter_odin",
+  "repo": "https://github.com/tree-sitter-grammars/tree-sitter-odin",
+  "revision": "d2ca8efb4487e156a60d5bd6db2598b872629403",
+  "license": "MIT",
+  "licenses": [
+    "Licenses/Additional/Odin-LICENSE.txt"
+  ],
+  "source": "package main\n\n// comment\nmain :: proc() {\n    count: int = 42\n    label := \"hello\"\n}\n",
+  "expected": [
+    [
+      "keyword.import",
+      "package"
+    ],
+    [
+      "keyword.function",
+      "proc"
+    ],
+    [
+      "function",
+      "main"
+    ],
+    [
+      "type.builtin",
+      "int"
+    ],
+    [
+      "number",
+      "42"
+    ],
+    [
+      "string",
+      "\"hello\""
+    ],
+    [
+      "comment",
+      "// comment"
+    ]
+  ],
+  "forbidden": [],
+  "notes": [],
+  "query_provenance": [
+    {
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-odin",
+      "revision": "d2ca8efb4487e156a60d5bd6db2598b872629403",
+      "path": "queries/highlights.scm"
+    },
+    {
+      "repo": "https://github.com/tree-sitter-grammars/tree-sitter-odin",
+      "revision": "d2ca8efb4487e156a60d5bd6db2598b872629403",
+      "path": "queries/injections.scm"
+    }
+  ],
+  "query_adaptations": [
+    "Map theme captures; remove editor spell and priority metadata; convert any-of? and lua-match? to match?; omit not-has-parent? by ordering generic identifier heuristics before declaration and call patterns."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "INI",
+  "member": "ini",
+  "symbol": "tree_sitter_ini",
+  "repo": "https://github.com/justinmk/tree-sitter-ini",
+  "revision": "e4018b5176132b4f3c5d6e61cea383f42288d0f5",
+  "license": "Apache-2.0",
+  "licenses": [
+    "Licenses/Additional/INI-LICENSE.txt"
+  ],
+  "source": "; server config\n[server]\nhost = 127.0.0.1\nport = 8080\n",
+  "expected": [
+    [
+      "comment",
+      "; server config\n"
+    ],
+    [
+      "type",
+      "server"
+    ],
+    [
+      "property",
+      "host"
+    ],
+    [
+      "operator",
+      "="
+    ]
+  ],
+  "forbidden": [],
+  "notes": [],
+  "query_provenance": [
+    {
+      "repo": "https://github.com/justinmk/tree-sitter-ini",
+      "revision": "e4018b5176132b4f3c5d6e61cea383f42288d0f5",
+      "path": "queries/highlights.scm"
+    }
+  ],
+  "query_adaptations": [
+    "Remove editor spell capture from comment pattern."
+  ]
+}
